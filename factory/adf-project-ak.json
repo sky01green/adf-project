@@ -1,0 +1,16 @@
+{
+	"name": "adf-project-ak",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "78bed977-6f1b-4156-a3e0-4dab7ac8f6e2",
+		"tenantId": "f0aef3ac-a4e7-4472-96c8-c988c2527da3"
+	}
+}
